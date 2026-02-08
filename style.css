@@ -1,0 +1,474 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Open Sans", sans-serif;
+}
+h1,h2,h3{
+     font-family: "Oswald", sans-serif;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+/* utility classes */
+#About,#Menu,#Testimonials,#Contact,#footer{
+    padding: 6rem 0;
+}
+.container{
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 2rem;
+}
+.text-brimary{
+     color: rgba(124, 72, 3, 0.637);
+}
+.hidding{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.logo{
+    width: 250px;
+}
+#header{
+    width: 100%;
+position: fixed;
+border-bottom: 1px solid rgba(37, 3, 3, 0.068);
+background: white;
+}
+#header #navbar{
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#header #navbar ul{
+    display: flex;
+}
+#header #navbar ul li{
+    position:relative;
+}
+#header #navbar ul li:hover a::before{
+ width: 80%;
+}
+#header #navbar ul li a::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+   width: 0%;
+    border-bottom: red 2px solid;
+    transition: ease all 0.3s;
+}
+#header #navbar ul li a{
+    display: inline-block;
+    margin-right: 30px;
+    color: rgba(14, 1, 1, 0.685);
+    font-size: 17px;
+    font-weight: 600;
+    transition: all ease 0.3s;
+    margin-bottom: 7px;
+}
+
+#header #navbar ul li a:hover{
+    color: rgb(221, 190, 16);
+}
+#Home{
+    background:rgba(5, 0, 0, 0.075) ;
+    background-image: url(img/home-bg.png);
+    background-size: 100%;
+    min-height: 100vh;
+}
+#Home .container .home-content{
+    display: grid;
+    grid-template-columns: 1.6fr 1.2fr;
+    align-items: center;
+    height: 100vh;
+}
+#Home .container .home-content .text-content h1{
+text-transform: uppercase;
+font-size: 70px;
+font-weight: 700;
+margin-bottom: 1rem;
+}
+#Home .container .home-content .text-content p{
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+}
+#Home .container .home-content .text-content .btn{
+    display: inline-block;
+    margin-top: 2rem;
+    border: none;
+    outline: none;
+    background: rgba(124, 72, 3, 0.637);
+    padding: 13px;
+    color: white;
+    border-radius: 28px;
+    font-size: 14px;
+    width: 130px;
+    cursor: pointer;
+    transition: all ease 0.3s;
+}
+#Home .container .home-content .text-content .btn:hover{
+    background:rgba(231, 150, 45, 0.637) ;
+}
+#Home .container img{
+    width: 100%;
+}
+.about-content{
+    display: grid;
+    grid-template-columns: 0.9fr 1.2fr;
+    align-items: center;
+    gap: 2rem;
+}
+.about-content .text-content,
+.about-content img{
+    width: 100%;
+}
+.about-content .text-content h2{
+margin-bottom: 15px;
+}
+.about-content .text-content .item1{
+    margin: 1.5rem 0;
+}
+
+#Menu .container .menu-content img{
+    width: 70px;
+}
+#Menu .container .menu-content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 2rem;
+}
+#Menu .container .menu-content .item{
+    display: flex;
+    border: 1px solid rgba(0, 0, 0, 0.034);
+    margin: 20px;
+    padding: 10px;
+}
+#Menu .container .menu-content .item .data{
+     display: flex;
+    align-items: center;
+    margin-left: 15px;
+}
+#menu .container .menu-content .item .text-brimary{
+margin-left:10px;
+}
+#Menu .container .menu-content .item img{
+    margin-left: -45px;
+}
+#Menu .container .menu-content .item h3{
+    margin-bottom: 20px;
+}
+
+#Testimonials .container h2{
+text-align: center;
+font-size: 30px;
+font-weight: 700;
+margin-bottom: 5rem;
+}
+#Testimonials .Testimonials-content{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-self: center;
+    gap: 2rem;
+}
+#Testimonials .Testimonials-content .item{
+    text-align: center;
+background: rgba(17, 1, 1, 0.075);
+padding: 1rem;
+}
+#Testimonials .Testimonials-content .item h3{
+font-size: 20px;
+margin: 10px 0;
+}
+#Testimonials .Testimonials-content .item img{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-top: -40px;
+}
+#Contact{
+    background: rgba(7, 0, 0, 0.096);
+}
+#Contact h2{
+    font-size: 27px;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+#Contact .row{
+    display: grid; 
+    grid-template-columns: 2fr 1.5fr;
+    column-gap: 2rem;
+}
+#Contact .row .contact-content{
+    background: white;
+    padding: 1.5rem ;
+}
+#Contact .row .contact-content h3{
+    margin-bottom: 13px;
+}
+#Contact .row .contact-content form input,
+textarea{
+    display: block;
+    width: 100%;
+    font-size: 20px;
+    margin-bottom: 1rem;
+    padding: 10px;
+}
+#Contact .row .contact-content button{
+    display:inline-block;
+    outline: none;
+    border: none;
+    width: 100%;
+    padding: 20px;
+    margin-top: 1rem;
+    color: white;
+    background: black;
+}
+
+#Contact .hidding .text-brimary{
+font-size: 17px;
+}
+#Contact .row iframe{
+    height: 100%;
+    width:100%;
+}
+#footer {
+    background-image: url(img/footer-bg.png);
+    width: 100%;
+}
+
+#footer .footer-top{
+    display: grid;
+    grid-template-columns: 2.5fr 2fr 2fr;
+}
+#footer .footer-top h3{ 
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+#footer .footer-top .item1{
+    margin-right: 2rem;
+    width: 100%;
+}
+#footer .footer-top .item1 p{
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+#footer .footer-top .item1 p i{
+    margin-right: 7px;
+}
+
+#footer .footer-top .item2{
+    margin-left: 6rem;
+}
+#footer .footer-top .item2 ul a{
+    color: white;
+     font-size: 13px;
+    font-weight: 500;
+    transition: ease all 0.3s ;
+}
+#footer .footer-top .item2 ul a:hover{
+    margin-left: 10px;
+}
+#footer .footer-top .item3{
+     margin-left: 5rem;
+}
+#footer .footer-top .item3 p{
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+}
+#footer .footer-top .item3 p i{
+    margin-right: 7px;
+     margin-bottom: 5px;
+}
+.right{
+background: rgba(0, 0, 0, 0.863);
+color: white;
+text-align: center;
+padding: 15px;
+}
+.right p{
+    font-size: 15px;
+    font-weight: 600;
+}
+@media(max-width:800px){
+    #Testimonials .Testimonials-content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+#footer .footer-top{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+}
+#footer .footer-top .item1{
+    margin-right: 0rem;
+}
+#footer .footer-top .item2{
+    margin: 0;
+}
+#footer .footer-top .item3{
+     margin-left: 0rem;
+}
+#header #navbar{
+   display: flex;
+   flex-direction: column;
+   text-align: center;
+}
+#header #navbar ul li:hover a::before{
+ width: 90%;
+}
+#header #navbar ul{
+    margin-bottom: 10px;
+}
+#header #navbar ul li a{
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+#Home .container .home-content{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+#Home .container .home-content .text-content{
+margin-top: 6rem;
+max-width: 80%;
+}
+#Home .container .home-content .text-content p,
+.text-content .text-brimary{
+    font-size: 25px;
+}
+#Home .container img{
+    width: 90%;
+    height: 300px;
+}
+#Home .container .home-content .text-content h1{
+text-transform: uppercase;
+font-size: 45px;
+}
+#footer .footer-top{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+#footer .footer-top h3{ 
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+#footer .footer-top .item1 p,
+#footer .footer-top .item2 p,
+#footer .footer-top .item3 p{
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+}
+@media(max-width:600px){ 
+    #header #navbar{
+   flex-direction: column;
+   text-align: center;
+}
+.logo{
+    width: 200px;
+    margin-bottom: 0px;
+}
+#header #navbar ul li a{
+    font-size: 15px;
+    font-weight: 600;
+}
+#header #navbar ul li:hover a::before{
+ width: 90%;
+}
+#Home .container .home-content{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+#Home .container .home-content .text-content{
+    max-width: 90%;
+}
+#Home .container .home-content .text-content h1{
+    font-size: 35px;
+}
+#Home .container .home-content .text-content p{
+    font-size: 15px;
+}
+#Home .container .home-content{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+#Home .container img{
+    width: 330px;
+    height: 250px;
+}
+.about-content,
+#Menu .container .menu-content{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+#Testimonials .Testimonials-content{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: auto;
+} 
+#Contact{
+    padding: 4rem 0;
+} 
+#Contact .row{
+    display: grid; 
+    grid-template-columns: repeat(1,1fr);
+    row-gap:1rem;
+}
+#Contact .row .contact-content{
+    background: white;
+    padding: 1rem ;
+}
+#Contact .row .contact-content form input,
+textarea{
+    display: block;
+    width: 100%;
+    font-size: 15px;
+    margin-bottom: 1rem;
+    padding: 7px;
+}
+#Contact .row .contact-content button{
+    padding: 15px;
+}
+#footer .footer-top{
+    display: grid;
+    grid-template-columns: 1fr;
+gap: 2rem;
+}
+#footer .footer-top .item1{
+    margin-right: 0rem;
+}
+#footer .footer-top .item2{
+    margin: 0;
+}
+#footer .footer-top .item3{
+     margin-left: 0rem;
+}
+#header #navbar ul {
+    margin-left: 12px;
+}
+#header #navbar ul li a{
+    padding-bottom: 7px;
+    margin: 0;
+    padding-right: 12px;
+}
+}
